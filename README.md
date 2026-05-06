@@ -1,2 +1,3 @@
 # Services_Reseaux_Lab
-This lab describe all my writeups in configuring the more crucial network service
+This lab describe all my writeups in configuring the more(s) crucial network service such as DNS, SSH, HTTP/HTTPS...
+
