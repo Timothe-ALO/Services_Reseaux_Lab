@@ -13,12 +13,13 @@ Step-by-step configuration and testing of the following services:
 | HTTP/HTTPS | Apache setup, virtual hosts, TLS certificates |
 | DHCP | Pool configuration, reservations, relay agents |
 | FTP | vsftpd setup, user isolation, passive mode |
+| NTP | Network Time Protocols |
 | NFS | Network file sharing, exports, permissions |
 
 ## Lab Environment
 
-- OS: Ubuntu Server / Debian
-- Virtualization: VirtualBox
+- OS: Ubuntu Server / Centos 8
+- Virtualization: Vmware ESXI  
 - Network: Internal host-only + NAT for internet access
 
 ## Documentation
